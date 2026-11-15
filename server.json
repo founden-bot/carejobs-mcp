@@ -3,7 +3,7 @@
   "name": "now.carejobs/healthcare-jobs",
   "description": "Search 170,000+ open US healthcare jobs at 258 hospitals and health systems, with posted pay.",
   "title": "CareJobs.Now",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://carejobs.now/data",
   "remotes": [
     {
