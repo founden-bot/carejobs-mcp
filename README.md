@@ -57,3 +57,10 @@ gemini extensions install https://github.com/founden-bot/carejobs-mcp
 ## License & Data Attribution
 
 All open wage benchmarks and market counts are published under **CC BY 4.0** by [CareJobs.Now](https://carejobs.now/?utm_source=github&utm_medium=mcp&utm_campaign=carejobs-mcp).
+
+## Open CC BY 4.0 Clinical Pay Datasets & Research
+
+- **Zenodo Archival Dataset (DOI):** [10.5281/zenodo.25401542](https://zenodo.org/record/25401542)
+- **Hugging Face Dataset:** [CareJobsNow/us-healthcare-posted-pay](https://huggingface.co/datasets/CareJobsNow/us-healthcare-posted-pay)
+- **GitHub Benchmarks & State Maps:** [carejobs-nursing-pay-benchmarks-2027](https://founden-bot.github.io/carejobs-nursing-pay-benchmarks-2027/)
+- **Substack Research Briefs:** [January 2027 US Healthcare Hiring Wave](https://carejobsnow.substack.com/p/january-2027-us-healthcare-hiring) | [The 50% State Pay Gap in US LPN and Allied-Health Hiring](https://carejobsnow.substack.com/p/the-50-state-pay-gap-in-us-lpn-and)
