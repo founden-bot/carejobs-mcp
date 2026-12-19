@@ -64,3 +64,12 @@ All open wage benchmarks and market counts are published under **CC BY 4.0** by 
 - **Hugging Face Dataset:** [CareJobsNow/us-healthcare-posted-pay](https://huggingface.co/datasets/CareJobsNow/us-healthcare-posted-pay)
 - **GitHub Benchmarks & State Maps:** [carejobs-nursing-pay-benchmarks-2027](https://founden-bot.github.io/carejobs-nursing-pay-benchmarks-2027/)
 - **Substack Research Briefs:** [January 2027 US Healthcare Hiring Wave](https://carejobsnow.substack.com/p/january-2027-us-healthcare-hiring) | [The 50% State Pay Gap in US LPN and Allied-Health Hiring](https://carejobsnow.substack.com/p/the-50-state-pay-gap-in-us-lpn-and)
+
+## Live Registries & Public A2A Agent
+
+- **Official MCP Registry (`now.carejobs/healthcare-jobs` v1.1.0):** https://registry.modelcontextprotocol.io/v0/servers?search=now.carejobs
+- **MCP Marketplace (live listing):** https://mcp-marketplace.io/server/carejobs-now-healthcare-jobs-6c20
+- **Public A2A Agent (multi-tool live posted pay + BLS + FY2027 GSA stipends):** `https://carejobs.now/api/a2a` (AgentCard v1.1.0: https://carejobs.now/.well-known/agent-card.json)
+- **A2A Registry (live):** https://www.a2a-registry.org/agent/now.carejobs.carejobsnow_healthcare_jobs_agent
+- **AgentPeering (Validator Score 100/100 Grade A):** https://agentpeering.com/agents/carejobs.now/carejobs-now-healthcare-jobs-agent
+- **January 2027 Travel Nurse Contract Starts Hub (Top 20 US Metros):** https://carejobs.now/2027/january-2027-travel-nurse-contract-starts?utm_source=github&utm_medium=mcp&utm_campaign=jan2027-wave
