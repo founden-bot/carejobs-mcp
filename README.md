@@ -10,7 +10,7 @@ A free, hosted, read-only [Model Context Protocol](https://modelcontextprotocol.
 - **AI Reference Maps:** `https://carejobs.now/llms.txt` and `https://carejobs.now/llms-full.txt`
 - **Open Data & Docs:** https://carejobs.now/data
 
-## Available Tools (12 Read-Only Tools)
+## Available Tools (14 Read-Only Tools)
 
 | Tool | What it does |
 | --- | --- |
@@ -26,6 +26,8 @@ A free, hosted, read-only [Model Context Protocol](https://modelcontextprotocol.
 | `compare_clinical_pay_by_state` | Compare BLS May 2025 OEWS wages and hiring openings across all 50 US states for 15 nursing and allied specialties (RN, LPN, CRNA, NP, PA, PT, OT, SLP, RRT, MRI, CT, Rad Tech, Sonographer, Surgical Tech). |
 | `compare_nlc_compact_rn_pay` | Compare Nurse Licensure Compact (NLC) multistate RN/LPN pay against high-paying non-compact endorsement states with official Board of Nursing fees. |
 | `get_2027_clinical_pay_hubs` | Retrieve direct URLs and wage summaries for 105 structured Q1/2027 US travel nurse, metro pay, sign-on bonus, clinical AI, and new-grad hiring hubs. |
+| `get_q1_2027_clinical_lanes` | Return live Q1 2027 US clinical hiring hub URLs and state x specialty deep links for extra PRN/weekend shifts (`/extra-shifts`), travel vs staff + sign-on bonuses (`/travel-or-staff`), 2027 new-grad residencies (`/new-grad-2027`), license reactivation (`/return-to-practice`), foreign-trained clinicians (`/trained-abroad`), 2027 caregiver/CNA minimum-wage floors (`/caregiver-minimum-wage`), and filterable RSS feeds. |
+| `get_shift_differentials` | Query verified night, evening, and weekend hospital shift differentials (median $/hr and % of base pay) by clinical role and employer, plus FLSA regular-rate overtime impact (`/shift-differentials`). |
 
 ## Quick Setup
 
@@ -72,4 +74,4 @@ All open wage benchmarks and market counts are published under **CC BY 4.0** by 
 - **Public A2A Agent (multi-tool live posted pay + BLS + FY2027 GSA stipends):** `https://carejobs.now/api/a2a` (AgentCard v1.1.0: https://carejobs.now/.well-known/agent-card.json)
 - **A2A Registry (live):** https://www.a2a-registry.org/agent/now.carejobs.carejobsnow_healthcare_jobs_agent
 - **AgentPeering (Validator Score 100/100 Grade A):** https://agentpeering.com/agents/carejobs.now/carejobs-now-healthcare-jobs-agent
-- **January 2027 Travel Nurse Contract Starts Hub (Top 20 US Metros):** https://carejobs.now/2027/january-2027-travel-nurse-contract-starts?utm_source=github&utm_medium=mcp&utm_campaign=jan2027-wave
+- **Q1 2027 Clinical Hiring & Pay Hubs:** [Extra PRN & Weekend Shifts](https://carejobs.now/extra-shifts) | [Shift Differentials & FLSA Overtime](https://carejobs.now/shift-differentials) | [Travel vs Staff + Sign-On Bonuses](https://carejobs.now/travel-or-staff) | [2027 New-Grad Residencies](https://carejobs.now/new-grad-2027) | [Return to Practice](https://carejobs.now/return-to-practice) | [Remote Clinical AI ($60-$150/hr)](https://carejobs.now/remote-clinical-ai-jobs) | [Caregiver Minimum Wage 2027](https://carejobs.now/caregiver-minimum-wage) | [Home Care Costs](https://carejobs.now/home-care-costs) | [Care Jobs Abroad](https://carejobs.now/care-jobs-abroad)
