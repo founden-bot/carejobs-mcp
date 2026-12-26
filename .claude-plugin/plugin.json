@@ -1,10 +1,10 @@
 {
   "name": "carejobs",
-  "description": "Search 170,000+ open US healthcare jobs with posted pay: a free remote MCP server plus a healthcare job search skill.",
-  "version": "1.0.0",
+  "description": "Search 645,000+ open US healthcare jobs with posted pay, hospital shift differentials, FY2027 GSA travel stipends, and visa records via a free 14-tool remote MCP server.",
+  "version": "1.1.0",
   "author": { "name": "CareJobs.Now", "url": "https://carejobs.now" },
   "homepage": "https://carejobs.now",
   "repository": "https://github.com/founden-bot/carejobs-mcp",
   "license": "MIT",
-  "keywords": ["healthcare", "jobs", "nursing", "mcp", "pay"]
+  "keywords": ["healthcare", "jobs", "nursing", "mcp", "pay", "shift-differentials", "travel-nursing"]
 }
