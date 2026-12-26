@@ -1,10 +1,10 @@
 openapi: 3.1.0
 info:
   title: CareJobs.Now open data
-  version: "1.0.0"
+  version: "1.1.0"
   description: >-
     Free, read-only JSON and CSV endpoints with the open US healthcare jobs CareJobs.Now reads every day from the
-    career sites of 258 hospitals, health systems, clinic groups and care companies, and the hourly pay those jobs post.
+    career sites of about 2,000 hospitals, health systems, clinic groups and care companies, and the hourly pay those jobs post.
     No authentication, CORS enabled, refreshed daily. Data under CC BY 4.0: cite CareJobs.Now with a link.
   contact:
     name: CareJobs.Now
@@ -54,6 +54,99 @@ paths:
             text/csv:
               schema:
                 type: string
+  /shift-differentials.json:
+    get:
+      operationId: getShiftDifferentials
+      summary: Night, evening, and weekend shift differentials by hospital, employer, and kind of job
+      responses:
+        "200":
+          description: Verified night, evening, and weekend shift differentials (USD per hour and percent of base) read nightly from US healthcare employers' open job postings, under CC BY 4.0.
+          content:
+            application/json:
+              schema:
+                type: object
+  /travel-nurse-pay.json:
+    get:
+      operationId: getTravelNursePay
+      summary: Weekly travel nurse and travel allied health pay benchmarks by specialty and US state
+      responses:
+        "200":
+          description: Weekly gross pay medians and middle halves (p25 to p75) across open travel nursing and allied assignments, by specialty and state, under CC BY 4.0.
+          content:
+            application/json:
+              schema:
+                type: object
+  /jobs.json:
+    get:
+      operationId: getWidgetJobs
+      summary: Open healthcare jobs with posted pay for widgets, calculators, and partner embeds
+      parameters:
+        - { name: kind, in: query, schema: { type: string }, description: "Kind-of-job slug, e.g. nurses, nursing-assistants, therapy-rehab" }
+        - { name: occupation, in: query, schema: { type: string }, description: "Specific occupation slug, e.g. registered-nurse" }
+        - { name: state, in: query, schema: { type: string }, description: "US state USPS code, e.g. TX" }
+        - { name: town, in: query, schema: { type: string }, description: "Town or city name" }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 50 }, description: "Number of open jobs to return" }
+      responses:
+        "200":
+          description: Matching open healthcare jobs with posted pay and attributed carejobs.now links, under CC BY 4.0.
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/jobs:
+    get:
+      operationId: searchJobs
+      summary: Search open US healthcare jobs (query string)
+      description: >-
+        Open jobs from employers' own career sites, with the pay each posting states. The same search as POST; GET
+        answers are cached at the edge for 5 minutes. About 120 calls a minute per caller.
+      parameters:
+        - { name: q, in: query, schema: { type: string }, description: "Keywords matched against job titles, e.g. night shift CNA" }
+        - { name: kind, in: query, schema: { type: string }, description: "Kind-of-job slug or comma-separated slugs (nurses, nursing-assistants, medical-assistants, therapy-rehab, pharmacy, ...)" }
+        - { name: employer, in: query, schema: { type: string }, description: "An employer's name or slug, e.g. Shore Medical Center or shore-medical-center" }
+        - { name: state, in: query, schema: { type: string }, description: "US state: its USPS code or its name, e.g. TX or Texas" }
+        - { name: country, in: query, schema: { type: string }, description: "Country (ISO-2 code or name, e.g. NG or Nigeria): only jobs open to applicants there" }
+        - { name: min_hourly_usd, in: query, schema: { type: number }, description: "Stated hourly ceiling at least this" }
+        - { name: since, in: query, schema: { type: string, format: date }, description: "First listed on or after (YYYY-MM-DD)" }
+        - { name: sort, in: query, schema: { type: string, enum: [balanced, recent, pay] } }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 50, default: 20 } }
+        - { name: offset, in: query, schema: { type: integer, minimum: 0 } }
+        - { name: src, in: query, schema: { type: string }, description: "The caller's source slug, carried on every job link" }
+      responses:
+        "200":
+          description: "{ total, jobs, more }: the matching jobs, each with title, employer, place, posted pay and its carejobs.now link."
+          content: { application/json: { schema: { type: object } } }
+        "400": { description: "A filter that cannot be read, with the reason." }
+    post:
+      operationId: searchJobsPost
+      summary: Search open US healthcare jobs (JSON body)
+      description: >-
+        The same search with the parameters as a JSON object, e.g. {"q": "night shift CNA", "state": "TX", "limit": 10}.
+        Nothing of a POST search is kept: the host's request log records method, path and status, never the body, and
+        this service stores no query.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                q: { type: string }
+                kind: { type: string }
+                employer: { type: string }
+                state: { type: string }
+                country: { type: string }
+                min_hourly_usd: { type: number }
+                since: { type: string, format: date }
+                sort: { type: string, enum: [balanced, recent, pay] }
+                limit: { type: integer, minimum: 1, maximum: 50 }
+                offset: { type: integer, minimum: 0 }
+                src: { type: string }
+      responses:
+        "200":
+          description: "{ total, jobs, more }, as GET."
+          content: { application/json: { schema: { type: object } } }
+        "400": { description: "Not a JSON object, or a filter that cannot be read." }
 components:
   schemas:
     Meta:
