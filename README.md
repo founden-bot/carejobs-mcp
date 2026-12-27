@@ -19,7 +19,7 @@ A free, hosted, read-only [Model Context Protocol](https://modelcontextprotocol.
 | `get_healthcare_job_market` | Live board totals (649,730 open roles, 89,259 added in the last 7 days) and hiring momentum. |
 | `get_healthcare_jobs_by_state` | Open healthcare jobs and hiring employers across all 50 US states + DC, or broken down by category in one state. |
 | `list_healthcare_employers` | Browse and search 9,974 US hospitals, health systems, clinics, and care employers with live open counts. |
-| `get_healthcare_employer` | Detailed profile, posted pay, hiring states, and live jobs for one US healthcare employer. |
+| `get_healthcare_employer` | Detailed profile, posted pay, hiring states, live jobs and, for 67 large employers, how they interview (hiring steps, timing, format, what to prepare) for one US healthcare employer. |
 | `check_employer_visa_record` | Look up US Department of Labor certified H-1B and PERM green-card sponsorship filings for a US healthcare employer. |
 | `calculate_travel_stipend` | Compute FY2027 federal GSA tax-free housing and meal stipend limits, estimated weekly net take-home, blended hourly rate, and W-2 staff equivalent by city and month. |
 | `calculate_gsa_blended_rate` | Compare 36-hour vs 48-hour travel nursing and allied-health pay packages with 1.5x overtime and GSA stipends against local BLS wages. |
