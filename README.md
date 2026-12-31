@@ -76,3 +76,10 @@ curl -s -X POST https://carejobs.now/api/mcp \
 ## License
 
 MIT. Open pay dataset and methodology published under CC BY 4.0 at https://carejobs.now/data.
+
+## Live Direct-Apply Web Hubs & RSS Feeds
+
+- [Direct-Apply US Hospital, Home Health & Allied Jobs](https://carejobs.now/us-healthcare-jobs/direct-apply?utm_source=github&utm_medium=mcp-readme&utm_campaign=q1-2027-direct-apply) ([RSS](https://carejobs.now/us-healthcare-jobs/feed.xml))
+- [Direct-Apply US Travel RN & Allied Contracts](https://carejobs.now/travel-healthcare-jobs/direct-apply?utm_source=github&utm_medium=mcp-readme&utm_campaign=q1-2027-direct-apply) ([RSS](https://carejobs.now/travel-healthcare-jobs/feed.xml))
+- [Local PRN, Per-Diem & Weekend Hospital Shifts](https://carejobs.now/extra-shifts?utm_source=github&utm_medium=mcp-readme&utm_campaign=q1-2027-direct-apply) ([RSS](https://carejobs.now/extra-shifts/feed.xml))
+- [Cross-Border Compact Healthcare Jobs](https://carejobs.now/cross-border-healthcare-jobs?utm_source=github&utm_medium=mcp-readme&utm_campaign=q1-2027-direct-apply) & [Home Health by Service Area](https://carejobs.now/home-health-and-hospice-jobs/by-area?utm_source=github&utm_medium=mcp-readme&utm_campaign=q1-2027-direct-apply)
