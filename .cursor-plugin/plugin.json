@@ -1,0 +1,32 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "carejobs-now",
+  "displayName": "CareJobs.Now",
+  "version": "1.2.0",
+  "description": "Search 600,000+ live US healthcare jobs with employer-posted pay, shift differentials, FY2027 GSA travel stipends, and visa sponsorship records via 21 free keyless read-only MCP tools.",
+  "author": {
+    "name": "CareJobs.Now (O-mega Enterprise, Inc.)",
+    "email": "hello@carejobs.now",
+    "url": "https://carejobs.now"
+  },
+  "homepage": "https://carejobs.now/data",
+  "repository": "https://github.com/founden-bot/carejobs-mcp",
+  "license": "MIT",
+  "logo": "assets/logo-400.png",
+  "keywords": [
+    "mcp",
+    "cursor",
+    "grok",
+    "healthcare",
+    "healthcare-jobs",
+    "nursing",
+    "travel-nursing",
+    "cna",
+    "lpn",
+    "pay-benchmarks",
+    "shift-differentials",
+    "gsa-stipends"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}
