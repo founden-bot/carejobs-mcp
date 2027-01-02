@@ -6,7 +6,9 @@ A free, hosted, keyless, read-only [Model Context Protocol](https://modelcontext
 - **Transport:** Streamable HTTP (JSON-RPC 2.0)
 - **Authentication:** None (public, read-only, free, no API key)
 - **Official MCP Registry:** `now.carejobs/healthcare-jobs`
+- **MCP Server Card:** `https://carejobs.now/.well-known/mcp/server-card.json`
 - **A2A Agent Card:** `https://carejobs.now/.well-known/agent-card.json`
+- **OpenAPI 3.1 Schema:** `https://carejobs.now/openapi.json` (YAML: `https://carejobs.now/openapi.yaml`)
 - **AI Reference Maps:** `https://carejobs.now/llms.txt` and `https://carejobs.now/llms-full.txt`
 - **Open Data & Docs:** https://carejobs.now/data
 
@@ -35,6 +37,12 @@ Add `https://carejobs.now/api/mcp` (or `https://github.com/founden-bot/carejobs-
 
 ```bash
 claude mcp add --transport http carejobs https://carejobs.now/api/mcp
+```
+
+### Gemini CLI
+
+```bash
+gemini mcp add --transport http carejobs https://carejobs.now/api/mcp
 ```
 
 ## Available Tools (21 Read-Only Tools)
